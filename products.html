@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Products | Sweet Crumbs Bakery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Our Products</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+
+        <span class="cart">
+            🛒 Cart: <span id="cart-count">0</span>
+        </span>
+    </nav>
+</header>
+
+<main>
+    <!-- Product container using Flexbox -->
+    <section class="products">
+
+        <!-- Product 1 -->
+        <article class="product">
+            <img src="images/bread.jpg" alt="Fresh Bread">
+            <h3>Fresh Bread</h3>
+            <p>Soft and warm bread baked daily.</p>
+            <p class="price">$3.00</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product">
+            <img src="images/cake.jpg" alt="Chocolate Cake">
+            <h3>Chocolate Cake</h3>
+            <p>Rich and creamy chocolate cake.</p>
+            <p class="price">$15.00</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product">
+            <img src="images/cookies.jpg" alt="Cookies">
+            <h3>Cookies</h3>
+            <p>Crunchy and sweet cookies.</p>
+            <p class="price">$5.00</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </article>
+
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Sweet Crumbs Bakery</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
